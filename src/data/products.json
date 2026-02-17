@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "title": "Monitor Gamer 24",
+    "description": "Frecuencia de 144Hz y 1ms de respuesta",
+    "code": "MON-001",
+    "price": 35000,
+    "stock": 10,
+    "category": "Electrónica",
+    "thumbnails": [],
+    "status": true
+  }
+]
